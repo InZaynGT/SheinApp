@@ -83,7 +83,7 @@
                     <span class="badge badge-orange" style="background-color: orange;">Parcialmente pagado</span>
                     @break
                     @case(5)
-                    <i class="fas fa-check text-success"></i>
+                    <i class="fas fa-check text-success">Pagado</i>
                     @break
                     @endswitch
                 </td>
